@@ -4,11 +4,21 @@
 
 Definition of the CV AI architect assistant project: instructions, skills and references
 
+An export of the definition of a Claude.ai project named "CV AI architect", mostly in Polish: project instructions,
+skills, reference files and two Python helper scripts. The note that came with the files says that it contains no
+candidate data and that some reference files and results were deliberately left out. The scripts were not run.
+
+The 14 original files are in `sources/original/`, unchanged, and indexed in
+[SOURCES.md](SOURCES.md). No version has been approved yet, so `versions/` and `deliverables/` hold no documents.
+
 Created from AI Chat Blueprint 0.4.0.
 
 ## Target LLM compatibility
 
-This project depends on no particular model or vendor. If your AI assistant does not load
+The definition was exported from a Claude.ai project and follows its layout. It was not tested here, with that or
+any other assistant: record tested models in each `VERSION_NOTES.md` and summarize them here.
+
+The project rules depend on no particular model or vendor. If your AI assistant does not load
 `AGENTS.md` automatically, ask it to read that file first. No model is tested yet: record tested
 models in each `VERSION_NOTES.md` and summarize them here.
 
